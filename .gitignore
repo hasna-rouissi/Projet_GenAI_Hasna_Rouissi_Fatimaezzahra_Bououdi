@@ -1,0 +1,18 @@
+# ignore all env files everywhere
+.env
+.env.*
+**/.env
+**/.env.*
+
+# python
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+# requirements-minimal-working.txt
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+motor==3.3.2
+pymongo==4.5.0
+pydantic==2.5.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+pypdf==3.17.0
+
+# Pour RAG - versions stables et compatibles
+langchain==0.0.354
+langchain-community==0.0.14
+openai==1.6.1
+faiss-cpu==1.7.4
+
+# Utilities
+requests==2.31.0
+httpx==0.25.1
