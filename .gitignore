@@ -1,17 +1,21 @@
-# ignore all env files everywhere
+# env
 .env
 .env.*
-**/.env
-**/.env.*
-
-# python
-__pycache__/
-*.pyc
+**/.env*
 
 # node
 node_modules/
 dist/
 build/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# logs
+*.log
 
 # OS
 .DS_Store
